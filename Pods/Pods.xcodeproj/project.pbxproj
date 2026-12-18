@@ -1,0 +1,1858 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		2637C40076F53A9EE06DA296E277732A /* UnityCoherenceLib */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 1CC354D8C169186A1DD364BC76B57ABD /* Build configuration list for PBXAggregateTarget "UnityCoherenceLib" */;
+			buildPhases = (
+				25999A0C8A3D4135C043D32DD22F8ADE /* [CP] Copy XCFrameworks */,
+			);
+			dependencies = (
+				4E757FBF49B195EFA5844FCBB404FD2E /* PBXTargetDependency */,
+			);
+			name = UnityCoherenceLib;
+		};
+		93D529076BA2F81743BF6033A35532F2 /* UnityAds */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 6D95D71380AFC387EC0335B772FA218C /* Build configuration list for PBXAggregateTarget "UnityAds" */;
+			buildPhases = (
+				1078A2A9C1F81C3C0C795BAC0482CDFE /* [CP] Copy XCFrameworks */,
+			);
+			dependencies = (
+				64286ECA3F07F7BD0964EDB8247149CB /* PBXTargetDependency */,
+				3194A34B7B8E57C29F19541AC895380A /* PBXTargetDependency */,
+				41B8918676159A4AA87A43ABDA507513 /* PBXTargetDependency */,
+			);
+			name = UnityAds;
+		};
+		A2E1CD763F5748382ECFDCFBD119D430 /* IronSourceAdQualitySDK */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = A862A6C2C315357AEA28CD2802572BFB /* Build configuration list for PBXAggregateTarget "IronSourceAdQualitySDK" */;
+			buildPhases = (
+				8D51DFE73E667BA629E99678D32FF7C9 /* [CP] Copy XCFrameworks */,
+			);
+			dependencies = (
+				A56CC4DA8917EA65569C90B1479E4245 /* PBXTargetDependency */,
+			);
+			name = IronSourceAdQualitySDK;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		06719BFE07CBB84134C6A732615F1EF0 /* Pods-UnityFramework-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 79C8ECE653DCB2A3E6BFE47FCDC86FFD /* Pods-UnityFramework-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		092791BBEDFBA308B6D7D98CB171E0C3 /* Pods-UnityFramework-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 0B731AFE18D981DE9683B5E7BFCE378A /* Pods-UnityFramework-dummy.m */; };
+		1FFCF8DC01768119785768EB812B30C7 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 347C94024CC99B87AFECF9FA44AF96A8 /* PrivacyInfo.xcprivacy */; };
+		4AF1EE51ABB35157245F4F70F98F01CD /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F7B9AF4E135251151ADBD85EDB9E4B05 /* PrivacyInfo.xcprivacy */; };
+		5C4E6F628416A565E6923AC4F9852A09 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 24A2998F31BCF2E405F888B916EFD855 /* PrivacyInfo.xcprivacy */; };
+		6F3A92FA0531B3A42548117B770C7C24 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		93C83DDB407088A7861CA0950D745601 /* Pods-Unity-iPhone-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = BF1EBC5B7606BC6A6C3701557A59CEC2 /* Pods-Unity-iPhone-dummy.m */; };
+		AFDF0572FAE3B9470FAD51A77BDD2A5E /* omsdk-v1.js in Resources */ = {isa = PBXBuildFile; fileRef = B64C24F0D27DA6D2D2FC6CE4A74351B8 /* omsdk-v1.js */; };
+		BCC4BC8776FD0ADE9E211C15E923397C /* omid-session-client-v1.js in Resources */ = {isa = PBXBuildFile; fileRef = 8941A912495A854D3670ADC7271E2BB7 /* omid-session-client-v1.js */; };
+		D1F85354341006CBE3158D78BDCF4BD2 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		DF2C8242DAA422373F9A26EC3797753E /* Pods-Unity-iPhone-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 65970B0C0B6C5E2BFEB65FF035AE9B9E /* Pods-Unity-iPhone-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1BECBEE20FC3F343E02796990BBE6E94 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A2E1CD763F5748382ECFDCFBD119D430;
+			remoteInfo = IronSourceAdQualitySDK;
+		};
+		340DDD3E397AA9419767542FC95E39C9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4317F1CA49C4682E275F7D8FF912FAD2;
+			remoteInfo = "IronSourceAdQualitySDK-IronSourceAdQualityPrivacyInfo";
+		};
+		3B3D15C1B2102676DF38286A300D1032 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2637C40076F53A9EE06DA296E277732A;
+			remoteInfo = UnityCoherenceLib;
+		};
+		4D2686687479C6A6CA8EBBB0E2FDF7C5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 40CB2353EB8127522BF63B858E0D6F2C;
+			remoteInfo = "UnityAds-UnityAdsResources";
+		};
+		5C31B88EF9B97949481D2986B29DA93A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A2E1CD763F5748382ECFDCFBD119D430;
+			remoteInfo = IronSourceAdQualitySDK;
+		};
+		6C372C1B90C53829EF31C43BFE7235BB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 93D529076BA2F81743BF6033A35532F2;
+			remoteInfo = UnityAds;
+		};
+		70A6E706A29674153B92BB596CF9D5F9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 243DF7FF0A7CDD9A765108595DDAC342;
+			remoteInfo = "UnityCoherenceLib-UnityCoherenceLib";
+		};
+		F9EE322B5EDBF4E1DEDF1CDA3907215C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2637C40076F53A9EE06DA296E277732A;
+			remoteInfo = UnityCoherenceLib;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		07ABB122C8F46261EFEC5A7FFD5E342A /* ISAdQualityAdType.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ISAdQualityAdType.h; path = "IronSourceAdQualitySDK.xcframework/ios-arm64_x86_64-simulator/Headers/ISAdQualityAdType.h"; sourceTree = "<group>"; };
+		07FCE6EB5E7E5C665FE190A53DA1E356 /* ISAdQualitySegment.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ISAdQualitySegment.h; path = "IronSourceAdQualitySDK.xcframework/ios-arm64_x86_64-simulator/Headers/ISAdQualitySegment.h"; sourceTree = "<group>"; };
+		0ADB2282F214F2C341AA476204083B6D /* Pods-Unity-iPhone-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-Unity-iPhone-Info.plist"; sourceTree = "<group>"; };
+		0B731AFE18D981DE9683B5E7BFCE378A /* Pods-UnityFramework-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-UnityFramework-dummy.m"; sourceTree = "<group>"; };
+		15DE49D4E6D7891FA1C7F1C4112D4488 /* UnityAds.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = UnityAds.debug.xcconfig; sourceTree = "<group>"; };
+		162C6E543C88BE63CF1DECBBE28824A5 /* ResourceBundle-IronSourceAdQualityPrivacyInfo-IronSourceAdQualitySDK-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-IronSourceAdQualityPrivacyInfo-IronSourceAdQualitySDK-Info.plist"; sourceTree = "<group>"; };
+		17A632BE819A4E42EEB3D2172A61B104 /* Pods-Unity-iPhone.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-Unity-iPhone.modulemap"; sourceTree = "<group>"; };
+		196B222352C56A68FC59622ED469C121 /* Pods-UnityFramework-resources.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-UnityFramework-resources.sh"; sourceTree = "<group>"; };
+		1A70702650FCC1F7FA50C03E733FE210 /* ResourceBundle-UnityCoherenceLib-UnityCoherenceLib-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-UnityCoherenceLib-UnityCoherenceLib-Info.plist"; sourceTree = "<group>"; };
+		1FA01A0542F40F85A62437049B7CAE77 /* UnityCoherenceLib-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "UnityCoherenceLib-xcframeworks.sh"; sourceTree = "<group>"; };
+		24A2998F31BCF2E405F888B916EFD855 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = Resources/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		25DCDF33A4C9D6E08478C0BC48EF0CF2 /* Pods-UnityFramework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-UnityFramework"; path = Pods_UnityFramework.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		2A80C6AE0C2C690D32CB9671E7EFD622 /* Pods-UnityFramework.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-UnityFramework.modulemap"; sourceTree = "<group>"; };
+		347C94024CC99B87AFECF9FA44AF96A8 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = "UnityCoherenceLib.xcframework/ios-arm64/UnityCoherenceLib.framework/PrivacyInfo.xcprivacy"; sourceTree = "<group>"; };
+		35A00F1DA0CC8177A784DF5421905AA4 /* Pods-UnityFramework-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-UnityFramework-Info.plist"; sourceTree = "<group>"; };
+		35DAC83087DA7C88C3702E5BE89EDC8B /* Pods-UnityFramework.releaseforprofiling.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-UnityFramework.releaseforprofiling.xcconfig"; sourceTree = "<group>"; };
+		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		3BE807897E9008B9A858B692E56AC630 /* UnityAds.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = UnityAds.release.xcconfig; sourceTree = "<group>"; };
+		432C97C126CBDCAFB65B509A62A38967 /* Pods-UnityFramework-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-UnityFramework-acknowledgements.markdown"; sourceTree = "<group>"; };
+		456A77BE27FAED9BF24FD7C36F211D53 /* ISAdQualityConfig.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ISAdQualityConfig.h; path = "IronSourceAdQualitySDK.xcframework/ios-arm64_x86_64-simulator/Headers/ISAdQualityConfig.h"; sourceTree = "<group>"; };
+		4B56517BC10FC9F19C329A6CD03FB507 /* ISAdQualityConfig.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ISAdQualityConfig.h; path = "IronSourceAdQualitySDK.xcframework/ios-arm64/Headers/ISAdQualityConfig.h"; sourceTree = "<group>"; };
+		4F72B87C616BB99EBED722995575EB0C /* UnityCoherenceLib.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; path = UnityCoherenceLib.xcframework; sourceTree = "<group>"; };
+		512BE0869C3CB0EDF52B2F1B65C4131F /* Pods-Unity-iPhone.releaseforprofiling.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Unity-iPhone.releaseforprofiling.xcconfig"; sourceTree = "<group>"; };
+		52F01770255AF60D14C45B3B47333A4F /* Pods-UnityFramework.releaseforrunning.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-UnityFramework.releaseforrunning.xcconfig"; sourceTree = "<group>"; };
+		57A4F8E82134600B413E1978FBDE1D37 /* Pods-Unity-iPhone.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Unity-iPhone.release.xcconfig"; sourceTree = "<group>"; };
+		656754285DB5B2C6109F811D0AC6F727 /* ISAdQualityMediationNetwork.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ISAdQualityMediationNetwork.h; path = "IronSourceAdQualitySDK.xcframework/ios-arm64_x86_64-simulator/Headers/ISAdQualityMediationNetwork.h"; sourceTree = "<group>"; };
+		65970B0C0B6C5E2BFEB65FF035AE9B9E /* Pods-Unity-iPhone-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-Unity-iPhone-umbrella.h"; sourceTree = "<group>"; };
+		735FD4C3FF207181117BDA46F1D8645C /* Pods-Unity-iPhone.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Unity-iPhone.debug.xcconfig"; sourceTree = "<group>"; };
+		75DF22C7080EC13E61A0B36C6E8201BB /* ISAdQualitySegment.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ISAdQualitySegment.h; path = "IronSourceAdQualitySDK.xcframework/ios-arm64/Headers/ISAdQualitySegment.h"; sourceTree = "<group>"; };
+		79C8ECE653DCB2A3E6BFE47FCDC86FFD /* Pods-UnityFramework-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-UnityFramework-umbrella.h"; sourceTree = "<group>"; };
+		7DA14812788DADFC728F07521E3C0BE8 /* Pods-Unity-iPhone */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-Unity-iPhone"; path = Pods_Unity_iPhone.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		7F5279F1A4602FEB6DE68709A3A5B1AE /* UnityCoherenceLib.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = UnityCoherenceLib.debug.xcconfig; sourceTree = "<group>"; };
+		80D09E2549EDCFD7A6365FBBAF81B230 /* IronSourceAdQualitySDK.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = IronSourceAdQualitySDK.debug.xcconfig; sourceTree = "<group>"; };
+		814245A0C1FAAB978B0B609769993738 /* UnityCoherenceLib-UnityCoherenceLib */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "UnityCoherenceLib-UnityCoherenceLib"; path = UnityCoherenceLib.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		81EA445226FCEB33F02F38793AD6F40B /* Pods-Unity-iPhone-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-Unity-iPhone-acknowledgements.plist"; sourceTree = "<group>"; };
+		866225623859024A879CDE3AD050DEF1 /* ISAdQualityAdType.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ISAdQualityAdType.h; path = "IronSourceAdQualitySDK.xcframework/ios-arm64/Headers/ISAdQualityAdType.h"; sourceTree = "<group>"; };
+		8941A912495A854D3670ADC7271E2BB7 /* omid-session-client-v1.js */ = {isa = PBXFileReference; includeInIndex = 1; name = "omid-session-client-v1.js"; path = "UnityAds.xcframework/ios-arm64/UnityAds.framework/omid-session-client-v1.js"; sourceTree = "<group>"; };
+		8A6A9091A6501C61F3D3C71AF75D969D /* UnityAds-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "UnityAds-xcframeworks.sh"; sourceTree = "<group>"; };
+		8D2B2D16468653172859298E223D68FE /* ResourceBundle-UnityAdsResources-UnityAds-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-UnityAdsResources-UnityAds-Info.plist"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A0A7D43BCED246505E5C356DBF98BE55 /* IronSourceAdQuality.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = IronSourceAdQuality.h; path = "IronSourceAdQualitySDK.xcframework/ios-arm64/Headers/IronSourceAdQuality.h"; sourceTree = "<group>"; };
+		A402126B43836E3511D77C3223B0E149 /* Pods-Unity-iPhone.releaseforrunning.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Unity-iPhone.releaseforrunning.xcconfig"; sourceTree = "<group>"; };
+		ACF48FDB97E127B57F2E4339A81985AC /* UnityCoherenceLib.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = UnityCoherenceLib.release.xcconfig; sourceTree = "<group>"; };
+		B64C24F0D27DA6D2D2FC6CE4A74351B8 /* omsdk-v1.js */ = {isa = PBXFileReference; includeInIndex = 1; name = "omsdk-v1.js"; path = "UnityAds.xcframework/ios-arm64/UnityAds.framework/omsdk-v1.js"; sourceTree = "<group>"; };
+		B82B0DEA828940E5FCF84AE4660A96D3 /* Pods-UnityFramework.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-UnityFramework.debug.xcconfig"; sourceTree = "<group>"; };
+		BEA9321BE3FAE804324B3495F4B39C10 /* UnityAds-UnityAdsResources */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "UnityAds-UnityAdsResources"; path = UnityAdsResources.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		BF1EBC5B7606BC6A6C3701557A59CEC2 /* Pods-Unity-iPhone-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-Unity-iPhone-dummy.m"; sourceTree = "<group>"; };
+		C0B16ED93874D1288A33E5E43EA040E0 /* IronSourceAdQualitySDK.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; path = IronSourceAdQualitySDK.xcframework; sourceTree = "<group>"; };
+		C893AF5C2C47205173E355DFBDDF135C /* Pods-UnityFramework-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-UnityFramework-acknowledgements.plist"; sourceTree = "<group>"; };
+		C9A7192B2D2B4548DB197FE4B93741DF /* ISAdQualityMediationNetwork.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ISAdQualityMediationNetwork.h; path = "IronSourceAdQualitySDK.xcframework/ios-arm64/Headers/ISAdQualityMediationNetwork.h"; sourceTree = "<group>"; };
+		C9BAD2DF6BFA41360986C72BE9616A6C /* IronSourceAdQualitySDK-IronSourceAdQualityPrivacyInfo */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "IronSourceAdQualitySDK-IronSourceAdQualityPrivacyInfo"; path = IronSourceAdQualityPrivacyInfo.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		CCE324C77952F615D0F1F61E6AE58E2C /* ISAdQualityCustomMediationRevenue.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ISAdQualityCustomMediationRevenue.h; path = "IronSourceAdQualitySDK.xcframework/ios-arm64_x86_64-simulator/Headers/ISAdQualityCustomMediationRevenue.h"; sourceTree = "<group>"; };
+		D05C6095B32B754E1DAA64D1C3999A41 /* UnityAds.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; path = UnityAds.xcframework; sourceTree = "<group>"; };
+		D66D080C9116FB688E1E80E7DE24DAE2 /* IronSourceAdQuality.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = IronSourceAdQuality.h; path = "IronSourceAdQualitySDK.xcframework/ios-arm64_x86_64-simulator/Headers/IronSourceAdQuality.h"; sourceTree = "<group>"; };
+		D89DCBE06DFB6294F3FFB5301911737F /* Pods-UnityFramework.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-UnityFramework.release.xcconfig"; sourceTree = "<group>"; };
+		DAA6081A5AFE95A20A5579F94D7429B2 /* IronSourceAdQualitySDK.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = IronSourceAdQualitySDK.release.xcconfig; sourceTree = "<group>"; };
+		E094B74FFB45E994AC9E7BC8FEFEF7DF /* IronSourceAdQualitySDK-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "IronSourceAdQualitySDK-xcframeworks.sh"; sourceTree = "<group>"; };
+		F0E0120E632BB840D9296419F6C071B3 /* ISAdQualityCustomMediationRevenue.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ISAdQualityCustomMediationRevenue.h; path = "IronSourceAdQualitySDK.xcframework/ios-arm64/Headers/ISAdQualityCustomMediationRevenue.h"; sourceTree = "<group>"; };
+		F7B9AF4E135251151ADBD85EDB9E4B05 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = "UnityAds.xcframework/ios-arm64/UnityAds.framework/PrivacyInfo.xcprivacy"; sourceTree = "<group>"; };
+		FD42E3A3C1B481CC0BC930CF3F82B148 /* Pods-Unity-iPhone-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-Unity-iPhone-acknowledgements.markdown"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0E0B5B2DC44910DA76474A5A1EA88C75 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5B6D70360558CA53F2E32EB36AE02964 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D1F85354341006CBE3158D78BDCF4BD2 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		72AF6AC7BA4C91A086A9DCBA8F3F9454 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		933693B6AB9E2A95FF0A6149AEA7C5C0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E8A869A47E6E7F3EF377035A6A45C866 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6F3A92FA0531B3A42548117B770C7C24 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4304A97EC236AD26EBEB2901B075BB8A /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8941A912495A854D3670ADC7271E2BB7 /* omid-session-client-v1.js */,
+				B64C24F0D27DA6D2D2FC6CE4A74351B8 /* omsdk-v1.js */,
+				F7B9AF4E135251151ADBD85EDB9E4B05 /* PrivacyInfo.xcprivacy */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		49B63249378233A01D317AAC6CD9D883 /* UnityCoherenceLib */ = {
+			isa = PBXGroup;
+			children = (
+				68A4A1CDA73EDBD26B653B3A1FD2B945 /* Frameworks */,
+				A1FBF826703611FBD177E7745EA79E04 /* Resources */,
+				B3E2B6762C418F3ADC575719AAE931DA /* Support Files */,
+			);
+			name = UnityCoherenceLib;
+			path = UnityCoherenceLib;
+			sourceTree = "<group>";
+		};
+		634377BE0D04D6B088F4AB3E83B8501E /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				78D87C08AEE61E3216B38CBC871C055A /* Pods-Unity-iPhone */,
+				95F702FC6AAAC4C0C977074573BC9B96 /* Pods-UnityFramework */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		68A4A1CDA73EDBD26B653B3A1FD2B945 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				4F72B87C616BB99EBED722995575EB0C /* UnityCoherenceLib.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		74E1FB9F2D1737D6124B2684F7BACCA8 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				8C7FCB2D0D9C4E9F76EB11119FA02F76 /* IronSourceAdQualitySDK */,
+				B7FF1D90E9719DF34B5F3AA3BDCF0ABB /* UnityAds */,
+				49B63249378233A01D317AAC6CD9D883 /* UnityCoherenceLib */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		78D87C08AEE61E3216B38CBC871C055A /* Pods-Unity-iPhone */ = {
+			isa = PBXGroup;
+			children = (
+				17A632BE819A4E42EEB3D2172A61B104 /* Pods-Unity-iPhone.modulemap */,
+				FD42E3A3C1B481CC0BC930CF3F82B148 /* Pods-Unity-iPhone-acknowledgements.markdown */,
+				81EA445226FCEB33F02F38793AD6F40B /* Pods-Unity-iPhone-acknowledgements.plist */,
+				BF1EBC5B7606BC6A6C3701557A59CEC2 /* Pods-Unity-iPhone-dummy.m */,
+				0ADB2282F214F2C341AA476204083B6D /* Pods-Unity-iPhone-Info.plist */,
+				65970B0C0B6C5E2BFEB65FF035AE9B9E /* Pods-Unity-iPhone-umbrella.h */,
+				735FD4C3FF207181117BDA46F1D8645C /* Pods-Unity-iPhone.debug.xcconfig */,
+				57A4F8E82134600B413E1978FBDE1D37 /* Pods-Unity-iPhone.release.xcconfig */,
+				512BE0869C3CB0EDF52B2F1B65C4131F /* Pods-Unity-iPhone.releaseforprofiling.xcconfig */,
+				A402126B43836E3511D77C3223B0E149 /* Pods-Unity-iPhone.releaseforrunning.xcconfig */,
+			);
+			name = "Pods-Unity-iPhone";
+			path = "Target Support Files/Pods-Unity-iPhone";
+			sourceTree = "<group>";
+		};
+		7FEF1B7A50EE15C1E9CFA44C0BB6D189 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D05C6095B32B754E1DAA64D1C3999A41 /* UnityAds.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		8C7FCB2D0D9C4E9F76EB11119FA02F76 /* IronSourceAdQualitySDK */ = {
+			isa = PBXGroup;
+			children = (
+				A0A7D43BCED246505E5C356DBF98BE55 /* IronSourceAdQuality.h */,
+				D66D080C9116FB688E1E80E7DE24DAE2 /* IronSourceAdQuality.h */,
+				866225623859024A879CDE3AD050DEF1 /* ISAdQualityAdType.h */,
+				07ABB122C8F46261EFEC5A7FFD5E342A /* ISAdQualityAdType.h */,
+				4B56517BC10FC9F19C329A6CD03FB507 /* ISAdQualityConfig.h */,
+				456A77BE27FAED9BF24FD7C36F211D53 /* ISAdQualityConfig.h */,
+				F0E0120E632BB840D9296419F6C071B3 /* ISAdQualityCustomMediationRevenue.h */,
+				CCE324C77952F615D0F1F61E6AE58E2C /* ISAdQualityCustomMediationRevenue.h */,
+				C9A7192B2D2B4548DB197FE4B93741DF /* ISAdQualityMediationNetwork.h */,
+				656754285DB5B2C6109F811D0AC6F727 /* ISAdQualityMediationNetwork.h */,
+				75DF22C7080EC13E61A0B36C6E8201BB /* ISAdQualitySegment.h */,
+				07FCE6EB5E7E5C665FE190A53DA1E356 /* ISAdQualitySegment.h */,
+				B64B8DB9AC6EA640B0A82D8D042D9CE2 /* Frameworks */,
+				9796E63057C687FCA007E46FB6C19821 /* Resources */,
+				CBFE2BB030AC7AA8F73BCC0083351A38 /* Support Files */,
+			);
+			name = IronSourceAdQualitySDK;
+			path = IronSourceAdQualitySDK;
+			sourceTree = "<group>";
+		};
+		95F702FC6AAAC4C0C977074573BC9B96 /* Pods-UnityFramework */ = {
+			isa = PBXGroup;
+			children = (
+				2A80C6AE0C2C690D32CB9671E7EFD622 /* Pods-UnityFramework.modulemap */,
+				432C97C126CBDCAFB65B509A62A38967 /* Pods-UnityFramework-acknowledgements.markdown */,
+				C893AF5C2C47205173E355DFBDDF135C /* Pods-UnityFramework-acknowledgements.plist */,
+				0B731AFE18D981DE9683B5E7BFCE378A /* Pods-UnityFramework-dummy.m */,
+				35A00F1DA0CC8177A784DF5421905AA4 /* Pods-UnityFramework-Info.plist */,
+				196B222352C56A68FC59622ED469C121 /* Pods-UnityFramework-resources.sh */,
+				79C8ECE653DCB2A3E6BFE47FCDC86FFD /* Pods-UnityFramework-umbrella.h */,
+				B82B0DEA828940E5FCF84AE4660A96D3 /* Pods-UnityFramework.debug.xcconfig */,
+				D89DCBE06DFB6294F3FFB5301911737F /* Pods-UnityFramework.release.xcconfig */,
+				35DAC83087DA7C88C3702E5BE89EDC8B /* Pods-UnityFramework.releaseforprofiling.xcconfig */,
+				52F01770255AF60D14C45B3B47333A4F /* Pods-UnityFramework.releaseforrunning.xcconfig */,
+			);
+			name = "Pods-UnityFramework";
+			path = "Target Support Files/Pods-UnityFramework";
+			sourceTree = "<group>";
+		};
+		9796E63057C687FCA007E46FB6C19821 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				24A2998F31BCF2E405F888B916EFD855 /* PrivacyInfo.xcprivacy */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		A1FBF826703611FBD177E7745EA79E04 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				347C94024CC99B87AFECF9FA44AF96A8 /* PrivacyInfo.xcprivacy */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		B3E2B6762C418F3ADC575719AAE931DA /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				1A70702650FCC1F7FA50C03E733FE210 /* ResourceBundle-UnityCoherenceLib-UnityCoherenceLib-Info.plist */,
+				1FA01A0542F40F85A62437049B7CAE77 /* UnityCoherenceLib-xcframeworks.sh */,
+				7F5279F1A4602FEB6DE68709A3A5B1AE /* UnityCoherenceLib.debug.xcconfig */,
+				ACF48FDB97E127B57F2E4339A81985AC /* UnityCoherenceLib.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/UnityCoherenceLib";
+			sourceTree = "<group>";
+		};
+		B64B8DB9AC6EA640B0A82D8D042D9CE2 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C0B16ED93874D1288A33E5E43EA040E0 /* IronSourceAdQualitySDK.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		B7FF1D90E9719DF34B5F3AA3BDCF0ABB /* UnityAds */ = {
+			isa = PBXGroup;
+			children = (
+				7FEF1B7A50EE15C1E9CFA44C0BB6D189 /* Frameworks */,
+				4304A97EC236AD26EBEB2901B075BB8A /* Resources */,
+				DF40A5CB8646B2B75EBF702D7991C1A2 /* Support Files */,
+			);
+			name = UnityAds;
+			path = UnityAds;
+			sourceTree = "<group>";
+		};
+		BB93AF9196EA0BD1872855BEF42F6E7F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C9BAD2DF6BFA41360986C72BE9616A6C /* IronSourceAdQualitySDK-IronSourceAdQualityPrivacyInfo */,
+				7DA14812788DADFC728F07521E3C0BE8 /* Pods-Unity-iPhone */,
+				25DCDF33A4C9D6E08478C0BC48EF0CF2 /* Pods-UnityFramework */,
+				BEA9321BE3FAE804324B3495F4B39C10 /* UnityAds-UnityAdsResources */,
+				814245A0C1FAAB978B0B609769993738 /* UnityCoherenceLib-UnityCoherenceLib */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CBFE2BB030AC7AA8F73BCC0083351A38 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				E094B74FFB45E994AC9E7BC8FEFEF7DF /* IronSourceAdQualitySDK-xcframeworks.sh */,
+				80D09E2549EDCFD7A6365FBBAF81B230 /* IronSourceAdQualitySDK.debug.xcconfig */,
+				DAA6081A5AFE95A20A5579F94D7429B2 /* IronSourceAdQualitySDK.release.xcconfig */,
+				162C6E543C88BE63CF1DECBBE28824A5 /* ResourceBundle-IronSourceAdQualityPrivacyInfo-IronSourceAdQualitySDK-Info.plist */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/IronSourceAdQualitySDK";
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				74E1FB9F2D1737D6124B2684F7BACCA8 /* Pods */,
+				BB93AF9196EA0BD1872855BEF42F6E7F /* Products */,
+				634377BE0D04D6B088F4AB3E83B8501E /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E4801F62A6B08CD9B5410329F1A18FDE /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		DF40A5CB8646B2B75EBF702D7991C1A2 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				8D2B2D16468653172859298E223D68FE /* ResourceBundle-UnityAdsResources-UnityAds-Info.plist */,
+				8A6A9091A6501C61F3D3C71AF75D969D /* UnityAds-xcframeworks.sh */,
+				15DE49D4E6D7891FA1C7F1C4112D4488 /* UnityAds.debug.xcconfig */,
+				3BE807897E9008B9A858B692E56AC630 /* UnityAds.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/UnityAds";
+			sourceTree = "<group>";
+		};
+		E4801F62A6B08CD9B5410329F1A18FDE /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		4B5428A88BBD997B8B5FF76A67EC16D7 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF2C8242DAA422373F9A26EC3797753E /* Pods-Unity-iPhone-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A673C2E0E4183EB543CEB92CD48766F2 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				06719BFE07CBB84134C6A732615F1EF0 /* Pods-UnityFramework-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		243DF7FF0A7CDD9A765108595DDAC342 /* UnityCoherenceLib-UnityCoherenceLib */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 213DAE23E9D17021F68D37CBFA2EE2AC /* Build configuration list for PBXNativeTarget "UnityCoherenceLib-UnityCoherenceLib" */;
+			buildPhases = (
+				C7615668DE7CF61BDB7EA4EFA11CD70A /* Sources */,
+				72AF6AC7BA4C91A086A9DCBA8F3F9454 /* Frameworks */,
+				EB9631215AB17AB970E11E5CAF1698EB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "UnityCoherenceLib-UnityCoherenceLib";
+			productName = UnityCoherenceLib;
+			productReference = 814245A0C1FAAB978B0B609769993738 /* UnityCoherenceLib-UnityCoherenceLib */;
+			productType = "com.apple.product-type.bundle";
+		};
+		40CB2353EB8127522BF63B858E0D6F2C /* UnityAds-UnityAdsResources */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7FF701F8ED6BBB62EB4DD675419E9ECD /* Build configuration list for PBXNativeTarget "UnityAds-UnityAdsResources" */;
+			buildPhases = (
+				E13BFF5AAD4F859AE02AFB8AB1949C32 /* Sources */,
+				933693B6AB9E2A95FF0A6149AEA7C5C0 /* Frameworks */,
+				28448E96A5DBD6000E1545B586606578 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "UnityAds-UnityAdsResources";
+			productName = UnityAdsResources;
+			productReference = BEA9321BE3FAE804324B3495F4B39C10 /* UnityAds-UnityAdsResources */;
+			productType = "com.apple.product-type.bundle";
+		};
+		4317F1CA49C4682E275F7D8FF912FAD2 /* IronSourceAdQualitySDK-IronSourceAdQualityPrivacyInfo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8E06A37B96EB752947648DA381571876 /* Build configuration list for PBXNativeTarget "IronSourceAdQualitySDK-IronSourceAdQualityPrivacyInfo" */;
+			buildPhases = (
+				03230ACA336188046A6418423674F2AB /* Sources */,
+				0E0B5B2DC44910DA76474A5A1EA88C75 /* Frameworks */,
+				AE63D167EC2220EA6E95EB9C46443450 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "IronSourceAdQualitySDK-IronSourceAdQualityPrivacyInfo";
+			productName = IronSourceAdQualityPrivacyInfo;
+			productReference = C9BAD2DF6BFA41360986C72BE9616A6C /* IronSourceAdQualitySDK-IronSourceAdQualityPrivacyInfo */;
+			productType = "com.apple.product-type.bundle";
+		};
+		B0317381620A11CC5B648A3E77B1453B /* Pods-Unity-iPhone */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FDB4AB1D4F07E0BFBBFAA7004D421103 /* Build configuration list for PBXNativeTarget "Pods-Unity-iPhone" */;
+			buildPhases = (
+				4B5428A88BBD997B8B5FF76A67EC16D7 /* Headers */,
+				9519EFE2550222DCBA0652445F341042 /* Sources */,
+				5B6D70360558CA53F2E32EB36AE02964 /* Frameworks */,
+				D65E4F496FDD7AAB81CBE78B23990BC0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Pods-Unity-iPhone";
+			productName = Pods_Unity_iPhone;
+			productReference = 7DA14812788DADFC728F07521E3C0BE8 /* Pods-Unity-iPhone */;
+			productType = "com.apple.product-type.framework";
+		};
+		B4FF6DA8F9BC9B1CB442ED949FBD3ECC /* Pods-UnityFramework */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D6D61C0B2CE160E67D9123612C4C4FBE /* Build configuration list for PBXNativeTarget "Pods-UnityFramework" */;
+			buildPhases = (
+				A673C2E0E4183EB543CEB92CD48766F2 /* Headers */,
+				C7D5FB1C2902A84C45D2BE9A4F30A42A /* Sources */,
+				E8A869A47E6E7F3EF377035A6A45C866 /* Frameworks */,
+				CE93116A46584D47413E62C2E7D30516 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E842F552576039D2B38A31DC4A4BB6BF /* PBXTargetDependency */,
+				6899AC9098BA010E7FA4E96E97A18C1C /* PBXTargetDependency */,
+				D6466930A820C374254C19EA0DE3C45C /* PBXTargetDependency */,
+			);
+			name = "Pods-UnityFramework";
+			productName = Pods_UnityFramework;
+			productReference = 25DCDF33A4C9D6E08478C0BC48EF0CF2 /* Pods-UnityFramework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = BB93AF9196EA0BD1872855BEF42F6E7F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A2E1CD763F5748382ECFDCFBD119D430 /* IronSourceAdQualitySDK */,
+				4317F1CA49C4682E275F7D8FF912FAD2 /* IronSourceAdQualitySDK-IronSourceAdQualityPrivacyInfo */,
+				B0317381620A11CC5B648A3E77B1453B /* Pods-Unity-iPhone */,
+				B4FF6DA8F9BC9B1CB442ED949FBD3ECC /* Pods-UnityFramework */,
+				93D529076BA2F81743BF6033A35532F2 /* UnityAds */,
+				40CB2353EB8127522BF63B858E0D6F2C /* UnityAds-UnityAdsResources */,
+				2637C40076F53A9EE06DA296E277732A /* UnityCoherenceLib */,
+				243DF7FF0A7CDD9A765108595DDAC342 /* UnityCoherenceLib-UnityCoherenceLib */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		28448E96A5DBD6000E1545B586606578 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BCC4BC8776FD0ADE9E211C15E923397C /* omid-session-client-v1.js in Resources */,
+				AFDF0572FAE3B9470FAD51A77BDD2A5E /* omsdk-v1.js in Resources */,
+				4AF1EE51ABB35157245F4F70F98F01CD /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AE63D167EC2220EA6E95EB9C46443450 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5C4E6F628416A565E6923AC4F9852A09 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CE93116A46584D47413E62C2E7D30516 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D65E4F496FDD7AAB81CBE78B23990BC0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EB9631215AB17AB970E11E5CAF1698EB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1FFCF8DC01768119785768EB812B30C7 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		1078A2A9C1F81C3C0C795BAC0482CDFE /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_ROOT}/Target Support Files/UnityAds/UnityAds-xcframeworks.sh",
+				"${PODS_ROOT}/UnityAds/UnityAds.xcframework",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputPaths = (
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/UnityAds/UnityAds.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/UnityAds/UnityAds-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		25999A0C8A3D4135C043D32DD22F8ADE /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_ROOT}/Target Support Files/UnityCoherenceLib/UnityCoherenceLib-xcframeworks.sh",
+				"${PODS_ROOT}/UnityCoherenceLib/UnityCoherenceLib.xcframework",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputPaths = (
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/UnityCoherenceLib/UnityCoherenceLib.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/UnityCoherenceLib/UnityCoherenceLib-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		8D51DFE73E667BA629E99678D32FF7C9 /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_ROOT}/Target Support Files/IronSourceAdQualitySDK/IronSourceAdQualitySDK-xcframeworks.sh",
+				"${PODS_ROOT}/IronSourceAdQualitySDK/IronSourceAdQualitySDK.xcframework",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputPaths = (
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/IronSourceAdQualitySDK/IronSourceAdQualitySDK.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/IronSourceAdQualitySDK/IronSourceAdQualitySDK-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		03230ACA336188046A6418423674F2AB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9519EFE2550222DCBA0652445F341042 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				93C83DDB407088A7861CA0950D745601 /* Pods-Unity-iPhone-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C7615668DE7CF61BDB7EA4EFA11CD70A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C7D5FB1C2902A84C45D2BE9A4F30A42A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				092791BBEDFBA308B6D7D98CB171E0C3 /* Pods-UnityFramework-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E13BFF5AAD4F859AE02AFB8AB1949C32 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3194A34B7B8E57C29F19541AC895380A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "UnityAds-UnityAdsResources";
+			target = 40CB2353EB8127522BF63B858E0D6F2C /* UnityAds-UnityAdsResources */;
+			targetProxy = 4D2686687479C6A6CA8EBBB0E2FDF7C5 /* PBXContainerItemProxy */;
+		};
+		41B8918676159A4AA87A43ABDA507513 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = UnityCoherenceLib;
+			target = 2637C40076F53A9EE06DA296E277732A /* UnityCoherenceLib */;
+			targetProxy = 3B3D15C1B2102676DF38286A300D1032 /* PBXContainerItemProxy */;
+		};
+		4E757FBF49B195EFA5844FCBB404FD2E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "UnityCoherenceLib-UnityCoherenceLib";
+			target = 243DF7FF0A7CDD9A765108595DDAC342 /* UnityCoherenceLib-UnityCoherenceLib */;
+			targetProxy = 70A6E706A29674153B92BB596CF9D5F9 /* PBXContainerItemProxy */;
+		};
+		64286ECA3F07F7BD0964EDB8247149CB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = IronSourceAdQualitySDK;
+			target = A2E1CD763F5748382ECFDCFBD119D430 /* IronSourceAdQualitySDK */;
+			targetProxy = 1BECBEE20FC3F343E02796990BBE6E94 /* PBXContainerItemProxy */;
+		};
+		6899AC9098BA010E7FA4E96E97A18C1C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = UnityAds;
+			target = 93D529076BA2F81743BF6033A35532F2 /* UnityAds */;
+			targetProxy = 6C372C1B90C53829EF31C43BFE7235BB /* PBXContainerItemProxy */;
+		};
+		A56CC4DA8917EA65569C90B1479E4245 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "IronSourceAdQualitySDK-IronSourceAdQualityPrivacyInfo";
+			target = 4317F1CA49C4682E275F7D8FF912FAD2 /* IronSourceAdQualitySDK-IronSourceAdQualityPrivacyInfo */;
+			targetProxy = 340DDD3E397AA9419767542FC95E39C9 /* PBXContainerItemProxy */;
+		};
+		D6466930A820C374254C19EA0DE3C45C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = UnityCoherenceLib;
+			target = 2637C40076F53A9EE06DA296E277732A /* UnityCoherenceLib */;
+			targetProxy = F9EE322B5EDBF4E1DEDF1CDA3907215C /* PBXContainerItemProxy */;
+		};
+		E842F552576039D2B38A31DC4A4BB6BF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = IronSourceAdQualitySDK;
+			target = A2E1CD763F5748382ECFDCFBD119D430 /* IronSourceAdQualitySDK */;
+			targetProxy = 5C31B88EF9B97949481D2986B29DA93A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		040233E7B791373EF31765E1B20C8C18 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3BE807897E9008B9A858B692E56AC630 /* UnityAds.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		052C7C95020B8D1399B364D2EBFBB539 /* ReleaseForProfiling */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DAA6081A5AFE95A20A5579F94D7429B2 /* IronSourceAdQualitySDK.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/IronSourceAdQualitySDK";
+				IBSC_MODULE = IronSourceAdQualitySDK;
+				INFOPLIST_FILE = "Target Support Files/IronSourceAdQualitySDK/ResourceBundle-IronSourceAdQualityPrivacyInfo-IronSourceAdQualitySDK-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_NAME = IronSourceAdQualityPrivacyInfo;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = ReleaseForProfiling;
+		};
+		06BD70D2B416EDF530AE5647CF1B4568 /* ReleaseForProfiling */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = ACF48FDB97E127B57F2E4339A81985AC /* UnityCoherenceLib.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = ReleaseForProfiling;
+		};
+		152D616809627FE48B75C91A6FCB49C1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B82B0DEA828940E5FCF84AE4660A96D3 /* Pods-UnityFramework.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-UnityFramework/Pods-UnityFramework-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-UnityFramework/Pods-UnityFramework.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		197FEB38FCB0EF752B6BD790AF82E799 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 80D09E2549EDCFD7A6365FBBAF81B230 /* IronSourceAdQualitySDK.debug.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		267CAE72DFD1EA600E593C08FA0C6B1E /* ReleaseForProfiling */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE_FOR_PROFILING=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = ReleaseForProfiling;
+		};
+		28E262F5885D456BADC126D6B375BA3E /* ReleaseForRunning */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = ACF48FDB97E127B57F2E4339A81985AC /* UnityCoherenceLib.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/UnityCoherenceLib";
+				IBSC_MODULE = UnityCoherenceLib;
+				INFOPLIST_FILE = "Target Support Files/UnityCoherenceLib/ResourceBundle-UnityCoherenceLib-UnityCoherenceLib-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_NAME = UnityCoherenceLib;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = ReleaseForRunning;
+		};
+		2DDA335B9B373E128194AFA9FB336172 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 735FD4C3FF207181117BDA46F1D8645C /* Pods-Unity-iPhone.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-Unity-iPhone/Pods-Unity-iPhone-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-Unity-iPhone/Pods-Unity-iPhone.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		3251F328BA9597979331730DD5C55FD2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D89DCBE06DFB6294F3FFB5301911737F /* Pods-UnityFramework.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-UnityFramework/Pods-UnityFramework-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-UnityFramework/Pods-UnityFramework.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		40D1E6298C2E4C9723093871E4CA9845 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3BE807897E9008B9A858B692E56AC630 /* UnityAds.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/UnityAds";
+				IBSC_MODULE = UnityAds;
+				INFOPLIST_FILE = "Target Support Files/UnityAds/ResourceBundle-UnityAdsResources-UnityAds-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_NAME = UnityAdsResources;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		503E87128259D4FEC81D358924E96E22 /* ReleaseForRunning */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = ACF48FDB97E127B57F2E4339A81985AC /* UnityCoherenceLib.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = ReleaseForRunning;
+		};
+		517B46350463BBAF67ADB92B670EA932 /* ReleaseForRunning */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE_FOR_RUNNING=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = ReleaseForRunning;
+		};
+		5B00F4B99730DE7A47A8D96916F01282 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 15DE49D4E6D7891FA1C7F1C4112D4488 /* UnityAds.debug.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		631DA52F9E5D65283E9734B3898ACFD9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 57A4F8E82134600B413E1978FBDE1D37 /* Pods-Unity-iPhone.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-Unity-iPhone/Pods-Unity-iPhone-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-Unity-iPhone/Pods-Unity-iPhone.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		6492846417EEE9CC670392E22873BD12 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DAA6081A5AFE95A20A5579F94D7429B2 /* IronSourceAdQualitySDK.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6A5C026ED62BBFE3380CD257EEFAEB20 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		6F4861B4D5E94D893F992D372859C40A /* ReleaseForProfiling */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = ACF48FDB97E127B57F2E4339A81985AC /* UnityCoherenceLib.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/UnityCoherenceLib";
+				IBSC_MODULE = UnityCoherenceLib;
+				INFOPLIST_FILE = "Target Support Files/UnityCoherenceLib/ResourceBundle-UnityCoherenceLib-UnityCoherenceLib-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_NAME = UnityCoherenceLib;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = ReleaseForProfiling;
+		};
+		6FC8CF355621FAC874C6FD3C8F5173CB /* ReleaseForRunning */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DAA6081A5AFE95A20A5579F94D7429B2 /* IronSourceAdQualitySDK.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/IronSourceAdQualitySDK";
+				IBSC_MODULE = IronSourceAdQualitySDK;
+				INFOPLIST_FILE = "Target Support Files/IronSourceAdQualitySDK/ResourceBundle-IronSourceAdQualityPrivacyInfo-IronSourceAdQualitySDK-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_NAME = IronSourceAdQualityPrivacyInfo;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = ReleaseForRunning;
+		};
+		71F4561EDD5F731CE0BBDDB4418CCF99 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7F5279F1A4602FEB6DE68709A3A5B1AE /* UnityCoherenceLib.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/UnityCoherenceLib";
+				IBSC_MODULE = UnityCoherenceLib;
+				INFOPLIST_FILE = "Target Support Files/UnityCoherenceLib/ResourceBundle-UnityCoherenceLib-UnityCoherenceLib-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_NAME = UnityCoherenceLib;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		7E1C35E82089E0B66E179CC35BFDEF13 /* ReleaseForProfiling */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 512BE0869C3CB0EDF52B2F1B65C4131F /* Pods-Unity-iPhone.releaseforprofiling.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-Unity-iPhone/Pods-Unity-iPhone-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-Unity-iPhone/Pods-Unity-iPhone.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = ReleaseForProfiling;
+		};
+		8179F9F6604194DE7588EA9DE8715BC8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DAA6081A5AFE95A20A5579F94D7429B2 /* IronSourceAdQualitySDK.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/IronSourceAdQualitySDK";
+				IBSC_MODULE = IronSourceAdQualitySDK;
+				INFOPLIST_FILE = "Target Support Files/IronSourceAdQualitySDK/ResourceBundle-IronSourceAdQualityPrivacyInfo-IronSourceAdQualitySDK-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_NAME = IronSourceAdQualityPrivacyInfo;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		82E486C94B6DBE1411A60B16238A2EC9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 15DE49D4E6D7891FA1C7F1C4112D4488 /* UnityAds.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/UnityAds";
+				IBSC_MODULE = UnityAds;
+				INFOPLIST_FILE = "Target Support Files/UnityAds/ResourceBundle-UnityAdsResources-UnityAds-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_NAME = UnityAdsResources;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		8EEB5943422DBAF41063F1F4FE07F911 /* ReleaseForProfiling */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3BE807897E9008B9A858B692E56AC630 /* UnityAds.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = ReleaseForProfiling;
+		};
+		9609D1817AE29D7D95B78C7EF4F4243E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = ACF48FDB97E127B57F2E4339A81985AC /* UnityCoherenceLib.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		960BF4D9ABEA69F1F4E9BD6122A56536 /* ReleaseForRunning */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 52F01770255AF60D14C45B3B47333A4F /* Pods-UnityFramework.releaseforrunning.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-UnityFramework/Pods-UnityFramework-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-UnityFramework/Pods-UnityFramework.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = ReleaseForRunning;
+		};
+		98CBB1FFE992DB100BBEAF393B3D13EF /* ReleaseForRunning */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3BE807897E9008B9A858B692E56AC630 /* UnityAds.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/UnityAds";
+				IBSC_MODULE = UnityAds;
+				INFOPLIST_FILE = "Target Support Files/UnityAds/ResourceBundle-UnityAdsResources-UnityAds-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_NAME = UnityAdsResources;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = ReleaseForRunning;
+		};
+		9C2A2BD89744966C71954B80E6D516AE /* ReleaseForRunning */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DAA6081A5AFE95A20A5579F94D7429B2 /* IronSourceAdQualitySDK.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = ReleaseForRunning;
+		};
+		A41499F5BE330AD430472CFEDD195581 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7F5279F1A4602FEB6DE68709A3A5B1AE /* UnityCoherenceLib.debug.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BB0E7A4EC4853E60D85DD3F90CBAC0DA /* ReleaseForProfiling */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DAA6081A5AFE95A20A5579F94D7429B2 /* IronSourceAdQualitySDK.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = ReleaseForProfiling;
+		};
+		C7DA09DEA9E2507835276A95FA4E074F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = ACF48FDB97E127B57F2E4339A81985AC /* UnityCoherenceLib.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/UnityCoherenceLib";
+				IBSC_MODULE = UnityCoherenceLib;
+				INFOPLIST_FILE = "Target Support Files/UnityCoherenceLib/ResourceBundle-UnityCoherenceLib-UnityCoherenceLib-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_NAME = UnityCoherenceLib;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		C87F41004A6F9A5C2FCAFAFD9F3857DB /* ReleaseForProfiling */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 35DAC83087DA7C88C3702E5BE89EDC8B /* Pods-UnityFramework.releaseforprofiling.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-UnityFramework/Pods-UnityFramework-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-UnityFramework/Pods-UnityFramework.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = ReleaseForProfiling;
+		};
+		C8CD10D1D781CD8CD681A0793777B718 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 80D09E2549EDCFD7A6365FBBAF81B230 /* IronSourceAdQualitySDK.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/IronSourceAdQualitySDK";
+				IBSC_MODULE = IronSourceAdQualitySDK;
+				INFOPLIST_FILE = "Target Support Files/IronSourceAdQualitySDK/ResourceBundle-IronSourceAdQualityPrivacyInfo-IronSourceAdQualitySDK-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_NAME = IronSourceAdQualityPrivacyInfo;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		D67D3D6F1380705E717C496C7A538319 /* ReleaseForProfiling */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3BE807897E9008B9A858B692E56AC630 /* UnityAds.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/UnityAds";
+				IBSC_MODULE = UnityAds;
+				INFOPLIST_FILE = "Target Support Files/UnityAds/ResourceBundle-UnityAdsResources-UnityAds-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_NAME = UnityAdsResources;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = ReleaseForProfiling;
+		};
+		DF5CE3EA6958B3AC22346DA90978D411 /* ReleaseForRunning */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3BE807897E9008B9A858B692E56AC630 /* UnityAds.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = ReleaseForRunning;
+		};
+		E873CA97BD124B21839AF13C9BE1CD18 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		EB02C94C7D9A7353EF69FE941F7BA1AE /* ReleaseForRunning */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A402126B43836E3511D77C3223B0E149 /* Pods-Unity-iPhone.releaseforrunning.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-Unity-iPhone/Pods-Unity-iPhone-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-Unity-iPhone/Pods-Unity-iPhone.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = ReleaseForRunning;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1CC354D8C169186A1DD364BC76B57ABD /* Build configuration list for PBXAggregateTarget "UnityCoherenceLib" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A41499F5BE330AD430472CFEDD195581 /* Debug */,
+				9609D1817AE29D7D95B78C7EF4F4243E /* Release */,
+				06BD70D2B416EDF530AE5647CF1B4568 /* ReleaseForProfiling */,
+				503E87128259D4FEC81D358924E96E22 /* ReleaseForRunning */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		213DAE23E9D17021F68D37CBFA2EE2AC /* Build configuration list for PBXNativeTarget "UnityCoherenceLib-UnityCoherenceLib" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71F4561EDD5F731CE0BBDDB4418CCF99 /* Debug */,
+				C7DA09DEA9E2507835276A95FA4E074F /* Release */,
+				6F4861B4D5E94D893F992D372859C40A /* ReleaseForProfiling */,
+				28E262F5885D456BADC126D6B375BA3E /* ReleaseForRunning */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A5C026ED62BBFE3380CD257EEFAEB20 /* Debug */,
+				E873CA97BD124B21839AF13C9BE1CD18 /* Release */,
+				267CAE72DFD1EA600E593C08FA0C6B1E /* ReleaseForProfiling */,
+				517B46350463BBAF67ADB92B670EA932 /* ReleaseForRunning */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6D95D71380AFC387EC0335B772FA218C /* Build configuration list for PBXAggregateTarget "UnityAds" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5B00F4B99730DE7A47A8D96916F01282 /* Debug */,
+				040233E7B791373EF31765E1B20C8C18 /* Release */,
+				8EEB5943422DBAF41063F1F4FE07F911 /* ReleaseForProfiling */,
+				DF5CE3EA6958B3AC22346DA90978D411 /* ReleaseForRunning */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7FF701F8ED6BBB62EB4DD675419E9ECD /* Build configuration list for PBXNativeTarget "UnityAds-UnityAdsResources" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				82E486C94B6DBE1411A60B16238A2EC9 /* Debug */,
+				40D1E6298C2E4C9723093871E4CA9845 /* Release */,
+				D67D3D6F1380705E717C496C7A538319 /* ReleaseForProfiling */,
+				98CBB1FFE992DB100BBEAF393B3D13EF /* ReleaseForRunning */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8E06A37B96EB752947648DA381571876 /* Build configuration list for PBXNativeTarget "IronSourceAdQualitySDK-IronSourceAdQualityPrivacyInfo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C8CD10D1D781CD8CD681A0793777B718 /* Debug */,
+				8179F9F6604194DE7588EA9DE8715BC8 /* Release */,
+				052C7C95020B8D1399B364D2EBFBB539 /* ReleaseForProfiling */,
+				6FC8CF355621FAC874C6FD3C8F5173CB /* ReleaseForRunning */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A862A6C2C315357AEA28CD2802572BFB /* Build configuration list for PBXAggregateTarget "IronSourceAdQualitySDK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				197FEB38FCB0EF752B6BD790AF82E799 /* Debug */,
+				6492846417EEE9CC670392E22873BD12 /* Release */,
+				BB0E7A4EC4853E60D85DD3F90CBAC0DA /* ReleaseForProfiling */,
+				9C2A2BD89744966C71954B80E6D516AE /* ReleaseForRunning */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D6D61C0B2CE160E67D9123612C4C4FBE /* Build configuration list for PBXNativeTarget "Pods-UnityFramework" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				152D616809627FE48B75C91A6FCB49C1 /* Debug */,
+				3251F328BA9597979331730DD5C55FD2 /* Release */,
+				C87F41004A6F9A5C2FCAFAFD9F3857DB /* ReleaseForProfiling */,
+				960BF4D9ABEA69F1F4E9BD6122A56536 /* ReleaseForRunning */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FDB4AB1D4F07E0BFBBFAA7004D421103 /* Build configuration list for PBXNativeTarget "Pods-Unity-iPhone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2DDA335B9B373E128194AFA9FB336172 /* Debug */,
+				631DA52F9E5D65283E9734B3898ACFD9 /* Release */,
+				7E1C35E82089E0B66E179CC35BFDEF13 /* ReleaseForProfiling */,
+				EB02C94C7D9A7353EF69FE941F7BA1AE /* ReleaseForRunning */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

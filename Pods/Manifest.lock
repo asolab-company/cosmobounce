@@ -1,0 +1,24 @@
+PODS:
+  - IronSourceAdQualitySDK (9.12.1)
+  - UnityAds (4.19.0):
+    - IronSourceAdQualitySDK (< 10.0.0)
+    - UnityCoherenceLib (= 0.1.0)
+  - UnityCoherenceLib (0.1.0)
+
+DEPENDENCIES:
+  - UnityAds (~> 4.19.0)
+
+SPEC REPOS:
+  https://github.com/CocoaPods/Specs:
+    - IronSourceAdQualitySDK
+    - UnityAds
+    - UnityCoherenceLib
+
+SPEC CHECKSUMS:
+  IronSourceAdQualitySDK: 76b97d962bd80f4c904c536766f320c59e2221cb
+  UnityAds: 40804188247edc15e4e173450a749dbb2fbc61c5
+  UnityCoherenceLib: d9be08c5b9c2880cb220c7ecd643f97ebda422b7
+
+PODFILE CHECKSUM: 90d85831beb574a0dc728acbc19e17fe1b029e46
+
+COCOAPODS: 1.16.2
