@@ -49,8 +49,7 @@ workflows:
       - name: Increment build number
         script: |
           set -e
-          LATEST_BUILD=$(app-store-connect get-latest-testflight-build-number "com.cosmobounce.game" || echo 1)
-          NEW_BUILD=$((LATEST_BUILD + 1))
+          NEW_BUILD=$((PROJECT_BUILD_NUMBER + 100))
           echo "Setting CFBundleVersion to $NEW_BUILD"
           agvtool new-version -all $NEW_BUILD
 
@@ -60,7 +59,22 @@ workflows:
           xcode-project build-ipa \
             --workspace "Unity-iPhone.xcworkspace" \
             --scheme "Unity-iPhone" \
-            --config Release
+            --config Release \
+            --archive-xcargs "IPHONEOS_DEPLOYMENT_TARGET=17.0 COMPILER_INDEX_STORE_ENABLE=NO"
+
+      - name: Check min iOS version
+        script: |
+          set -e
+          rm -rf /tmp/ipa
+          unzip -q build/ios/ipa/*.ipa -d /tmp/ipa
+          APP=$(ls -d /tmp/ipa/Payload/*.app)
+          FW="$APP/Frameworks/UnityRuntime.framework"
+          EXE=$(plutil -extract CFBundleExecutable raw "$FW/Info.plist")
+          A=$(plutil -extract MinimumOSVersion raw "$APP/Info.plist")
+          F=$(plutil -extract MinimumOSVersion raw "$FW/Info.plist")
+          B=$(xcrun vtool -show-build "$FW/$EXE" | awk '/minos/{print $2; exit}')
+          echo "App: $A | Framework plist: $F | Framework binary: $B"
+          [ "$A" = "$F" ] && [ "$F" = "$B" ]
 
     artifacts:
       - build/ios/ipa/*.ipa
