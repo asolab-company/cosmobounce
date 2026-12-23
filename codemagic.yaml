@@ -56,14 +56,43 @@ workflows:
       - name: Fix MinimumOSVersion in Info.plist
         script: |
           set -e
-          FOUND=0
-          while IFS= read -r P; do
-            if OLD=$(plutil -extract MinimumOSVersion raw "$P" 2>/dev/null); then
-              echo "$P: $OLD -> 17.0"
-              plutil -replace MinimumOSVersion -string "17.0" "$P"
-              FOUND=1
-            fi
-          done < <(find . -name "*.plist" -not -path "*.framework/*" -not -path "*.xcframework/*" -not -path "./build/*")
-          if [ "$FOUND" = "0" ]; then
-            echo "MinimumOSVersion not found in plist files. Other places:"
-            grep -rnI "MinimumOSVersion" . --exclude-dir=.git --exclude-dir=build | cut -c1-300 | head
+          echo "Where MinimumOSVersion is mentioned:"
+          grep -rnI "MinimumOSVersion" . --exclude-dir=.git --exclude-dir=build | cut -c1-300 | head -20 || true
+          echo "Changed files:"
+          find . -name "*.plist" -not -path "*.framework/*" -not -path "*.xcframework/*" -not -path "./build/*" -exec grep -q "MinimumOSVersion" {} \; -exec /usr/libexec/PlistBuddy -c "Set :MinimumOSVersion 17.0" {} \; -print
+
+      - name: Build iOS ipa
+        script: |
+          set -e
+          xcode-project build-ipa \
+            --workspace "Unity-iPhone.xcworkspace" \
+            --scheme "Unity-iPhone" \
+            --config Release \
+            --archive-xcargs "IPHONEOS_DEPLOYMENT_TARGET=17.0 COMPILER_INDEX_STORE_ENABLE=NO"
+
+      - name: Check min iOS version
+        script: |
+          set -e
+          rm -rf /tmp/ipa
+          unzip -q build/ios/ipa/*.ipa -d /tmp/ipa
+          APP=$(ls -d /tmp/ipa/Payload/*.app)
+          FW="$APP/Frameworks/UnityRuntime.framework"
+          EXE=$(plutil -extract CFBundleExecutable raw "$FW/Info.plist")
+          A=$(plutil -extract MinimumOSVersion raw "$APP/Info.plist")
+          F=$(plutil -extract MinimumOSVersion raw "$FW/Info.plist")
+          B=$(xcrun vtool -show-build "$FW/$EXE" | awk '/minos/{print $2; exit}')
+          echo "App: $A | Framework plist: $F | Framework binary: $B"
+          [ "$A" = "$F" ] && [ "$F" = "$B" ]
+
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - build/ios/logs/*.log
+      - $HOME/Library/Logs/xcodebuild/*.log
+
+    publishing:
+      app_store_connect:
+        issuer_id: $APP_STORE_CONNECT_ISSUER_ID
+        key_id: $APP_STORE_CONNECT_KEY_ID
+        api_key: $APP_STORE_CONNECT_PRIVATE_KEY
+        submit_to_testflight: true
+        submit_to_app_store: false
