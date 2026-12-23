@@ -2,7 +2,7 @@ workflows:
   ios-workflow:
     name: iOS Workflow
     max_build_duration: 120
-
+ 
     environment:
       xcode: 26.4
       ios_signing:
@@ -10,7 +10,7 @@ workflows:
         bundle_identifier: com.cosmobounce.game
       groups:
         - Unity-iPhone
-
+ 
     scripts:
       - name: Sanity check env
         script: |
@@ -18,7 +18,7 @@ workflows:
           test -n "$APP_STORE_CONNECT_ISSUER_ID" || (echo "ISSUER_ID empty" && exit 1)
           test -n "$APP_STORE_CONNECT_KEY_ID" || (echo "KEY_ID empty" && exit 1)
           test -n "$APP_STORE_CONNECT_PRIVATE_KEY" || (echo "PRIVATE_KEY empty" && exit 1)
-
+ 
       - name: Fetch signing files
         script: |
           set -e
@@ -29,38 +29,30 @@ workflows:
             --key-id "$APP_STORE_CONNECT_KEY_ID" \
             --private-key "$APP_STORE_CONNECT_PRIVATE_KEY" \
             --create
-
+ 
       - name: Setup keychain
         script: |
           set -e
           keychain initialize
           keychain add-certificates
-
+ 
       - name: Install CocoaPods
         script: |
           set -e
           pod install --repo-update
-
+ 
       - name: Apply provisioning to project
         script: |
           set -e
           xcode-project use-profiles --project "Unity-iPhone.xcodeproj"
-
+ 
       - name: Increment build number
         script: |
           set -e
           NEW_BUILD=$((PROJECT_BUILD_NUMBER + 100))
           echo "Setting CFBundleVersion to $NEW_BUILD"
           agvtool new-version -all $NEW_BUILD
-
-      - name: Fix MinimumOSVersion in Info.plist
-        script: |
-          set -e
-          echo "Where MinimumOSVersion is mentioned:"
-          grep -rnI "MinimumOSVersion" . --exclude-dir=.git --exclude-dir=build | cut -c1-300 | head -20 || true
-          echo "Changed files:"
-          find . -name "*.plist" -not -path "*.framework/*" -not -path "*.xcframework/*" -not -path "./build/*" -exec grep -q "MinimumOSVersion" {} \; -exec /usr/libexec/PlistBuddy -c "Set :MinimumOSVersion 17.0" {} \; -print
-
+ 
       - name: Build iOS ipa
         script: |
           set -e
@@ -69,7 +61,27 @@ workflows:
             --scheme "Unity-iPhone" \
             --config Release \
             --archive-xcargs "IPHONEOS_DEPLOYMENT_TARGET=17.0 COMPILER_INDEX_STORE_ENABLE=NO"
-
+ 
+      - name: Fix framework min iOS version and re-sign
+        script: |
+          set -e
+          IPA=$(ls "$PWD"/build/ios/ipa/*.ipa | head -1)
+          rm -rf /tmp/fix /tmp/cert*
+          mkdir -p /tmp/fix
+          unzip -q "$IPA" -d /tmp/fix
+          APP=$(ls -d /tmp/fix/Payload/*.app)
+          FW="$APP/Frameworks/UnityRuntime.framework"
+          codesign -d --extract-certificates=/tmp/cert "$APP"
+          ID=$(openssl x509 -inform DER -in /tmp/cert0 -noout -fingerprint -sha1 | sed 's/.*=//' | tr -d ':')
+          echo "Signing certificate: $ID"
+          plutil -replace MinimumOSVersion -string "17.0" "$FW/Info.plist"
+          codesign -f -s "$ID" --preserve-metadata=identifier,entitlements,flags "$FW"
+          codesign -f -s "$ID" --preserve-metadata=identifier,entitlements,flags "$APP"
+          codesign --verify --deep --strict --verbose=2 "$APP"
+          rm "$IPA"
+          cd /tmp/fix
+          zip -qry "$IPA" .
+ 
       - name: Check min iOS version
         script: |
           set -e
@@ -83,12 +95,12 @@ workflows:
           B=$(xcrun vtool -show-build "$FW/$EXE" | awk '/minos/{print $2; exit}')
           echo "App: $A | Framework plist: $F | Framework binary: $B"
           [ "$A" = "$F" ] && [ "$F" = "$B" ]
-
+ 
     artifacts:
       - build/ios/ipa/*.ipa
       - build/ios/logs/*.log
       - $HOME/Library/Logs/xcodebuild/*.log
-
+ 
     publishing:
       app_store_connect:
         issuer_id: $APP_STORE_CONNECT_ISSUER_ID
@@ -96,3 +108,5 @@ workflows:
         api_key: $APP_STORE_CONNECT_PRIVATE_KEY
         submit_to_testflight: true
         submit_to_app_store: false
+ 
+Відповідь Claude завершено
